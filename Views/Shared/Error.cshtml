@@ -1,0 +1,18 @@
+@model TowerBayResort.Models.ErrorViewModel
+@{
+    ViewData["Title"] = "Error";
+}
+
+<section class="content-section">
+    <div class="container">
+        <div class="content-card" style="text-align:center; padding: 4rem 2rem;">
+            <h1>An Error Occurred</h1>
+            <p>We apologise — something went wrong. Please try again or contact our concierge team.</p>
+            @if (Model.ShowRequestId)
+            {
+                <p style="font-size:0.75rem; color: var(--text-faint);">Request ID: <code>@Model.RequestId</code></p>
+            }
+            <a class="btn btn-accent" asp-controller="Home" asp-action="Index" style="margin-top:1.5rem;">Return Home</a>
+        </div>
+    </div>
+</section>
